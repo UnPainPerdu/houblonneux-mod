@@ -125,6 +125,66 @@ public class ModRecipeProvider extends RecipeProvider
         shapelessRecipe(ModItemRegister.REAL_DWARVE_GLASS, ModItemRegister.REAL_DWARVE_BOTTLE, ModItemRegister.EMPTY_POLYMORPHIC_GLASS);
         shapelessRecipe(ModItemRegister.PIED_DE_GEANTS_GLASS, ModItemRegister.PIED_DE_GEANTS_BOTTLE, ModItemRegister.EMPTY_POLYMORPHIC_GLASS);
         shapelessRecipe(ModItemRegister.LA_BLANCHE_DE_CHEZ_NOUS_GLASS, ModItemRegister.LA_BLANCHE_DE_CHEZ_NOUS_BOTTLE, ModItemRegister.EMPTY_POLYMORPHIC_GLASS);
+        //tools
+        //  beer_canon
+        this.shaped(RecipeCategory.TOOLS, ModItemRegister.BEER_CANON, 1)
+                .define('x', ModItemRegister.BASE_BARREL)
+                .define('y', ModItemRegister.BASE_INJECTOR)
+                .define('z', ModItemRegister.BASE_PRESSURIZER)
+                .pattern(" y")
+                .pattern("xz")
+                .unlockedBy("has_canon_part", this.has(ModItemRegister.BASE_BARREL))
+                .unlockedBy("has_injector_part", this.has(ModItemRegister.BASE_INJECTOR))
+                .unlockedBy("has_pressurizer_part", this.has(ModItemRegister.BASE_PRESSURIZER))
+                .save(this.output);
+        //      part
+        this.shaped(RecipeCategory.MISC, ModItemRegister.BASE_BARREL, 1)
+                .define('x', Tags.Items.INGOTS_COPPER)
+                .define('y', Items.COPPER_BLOCK)
+                .pattern("xyx")
+                .unlockedBy("has_copper_ingot", this.has(Tags.Items.INGOTS_COPPER))
+                .save(this.output);
+        this.shaped(RecipeCategory.MISC, ModItemRegister.BASE_INJECTOR, 1)
+                .define('x', Tags.Items.INGOTS_COPPER)
+                .define('y', Tags.Items.INGOTS_GOLD)
+                .pattern("yyy")
+                .pattern("xxx")
+                .unlockedBy("has_copper_ingot", this.has(Tags.Items.INGOTS_COPPER))
+                .save(this.output);
+        this.shaped(RecipeCategory.MISC, ModItemRegister.BASE_PRESSURIZER, 1)
+                .define('x', Items.COPPER_BLOCK)
+                .define('y', Tags.Items.INGOTS_GOLD)
+                .pattern(" yx")
+                .pattern("yxx")
+                .unlockedBy("has_copper_ingot", this.has(Tags.Items.INGOTS_COPPER))
+                .save(this.output);
+        //      upgrade
+        this.shaped(RecipeCategory.MISC, ModItemRegister.LONG_BARREL_UPGRADE, 1)
+                .define('x', ModItemRegister.BASE_BARREL)
+                .define('y', Tags.Items.INGOTS_GOLD)
+                .pattern("yyy")
+                .pattern("xxx")
+                .pattern("yyy")
+                .unlockedBy("has_canon_part", this.has(ModItemRegister.BASE_BARREL))
+                .save(this.output);
+        this.shaped(RecipeCategory.MISC, ModItemRegister.CAPACITOR_UPGRADE, 1)
+                .define('x', Items.COPPER_BLOCK)
+                .define('y', ModItemRegister.BASE_INJECTOR)
+                .pattern(" x ")
+                .pattern("xyx")
+                .pattern(" x ")
+                .unlockedBy("has_injector_part", this.has(ModItemRegister.BASE_INJECTOR))
+                .save(this.output);
+        this.shaped(RecipeCategory.MISC, ModItemRegister.SHAKER_UPGRADE, 1)
+                .define('x', Items.COPPER_BLOCK)
+                .define('y', Tags.Items.INGOTS_GOLD)
+                .define('z', Tags.Items.GEMS_DIAMOND)
+                .define('a', ModItemRegister.BASE_PRESSURIZER)
+                .pattern("yy")
+                .pattern("za")
+                .pattern("xx")
+                .unlockedBy("has_pressurizer_part", this.has(ModItemRegister.BASE_PRESSURIZER))
+                .save(this.output);
     }
 
     /**

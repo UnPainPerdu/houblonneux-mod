@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "x": "#c:ingots/copper",
+    "y": "minecraft:copper_block"
+  },
+  "pattern": [
+    "xyx"
+  ],
+  "result": {
+    "id": "houblonneux:base_barrel"
+  }
+}

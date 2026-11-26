@@ -75,6 +75,20 @@ public class ModItemTagProvider extends BlockTagCopyingItemTagProvider
                         ModItemRegister.EMPTY_POLYMORPHIC_GLASS
                 ));
         this.copy(ModBlockTags.BREWING_BARREL, ModItemTags.BREWING_BARREL);
+
+        this.addToTag(ModItemTags.BEER_CANON_PART, Stream.of(
+                        ModItemRegister.BASE_BARREL,
+                        ModItemRegister.BASE_INJECTOR,
+                        ModItemRegister.BASE_PRESSURIZER
+                )
+        );
+
+        this.addToTag(ModItemTags.BEER_CANON_UPGRADE, Stream.of(
+                        ModItemRegister.CAPACITOR_UPGRADE,
+                        ModItemRegister.LONG_BARREL_UPGRADE,
+                        ModItemRegister.SHAKER_UPGRADE
+                )
+        );
     }
 
     @SafeVarargs

@@ -1,7 +1,7 @@
 package com.unpainperdu.houblonneux.datagen.asset.model;
 
 import com.unpainperdu.houblonneux.Houblonneux;
-import com.unpainperdu.houblonneux.register.block.ModBlockRegister;
+import com.unpainperdu.houblonneux.register.item.ModItemRegister;
 import net.minecraft.client.data.models.BlockModelGenerators;
 import net.minecraft.client.data.models.ItemModelGenerators;
 import net.minecraft.client.data.models.ModelProvider;
@@ -57,6 +57,13 @@ public class ModelProviderDispatcher extends ModelProvider
     private boolean itemFilter(Holder<Item> holder)
     {
         List<Holder<Item>> filter = List.of(
+                ModItemRegister.BASE_BARREL,
+                ModItemRegister.BASE_GRIP,
+                ModItemRegister.BASE_INJECTOR,
+                ModItemRegister.BASE_PRESSURIZER,
+                ModItemRegister.LONG_BARREL_UPGRADE,
+                ModItemRegister.CAPACITOR_UPGRADE,
+                ModItemRegister.SHAKER_UPGRADE
         );
         ResourceKey<Item> key = holder.getKey();
         if (key != null)

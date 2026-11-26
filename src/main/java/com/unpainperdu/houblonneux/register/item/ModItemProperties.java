@@ -177,4 +177,8 @@ public class ModItemProperties
         public static final Item.Properties BREWING_BARREL_PROPERTIES = new Item.Properties()
                 .stacksTo(1);
     }
+
+    public static final Item.Properties BEER_CANON_PROPERTIES = new Item.Properties()
+            .component(DataComponents.USE_REMAINDER, new UseRemainder(new ItemStackTemplate(ModItemRegister.EMPTY_POLYMORPHIC_GLASS)))
+            .stacksTo(1);
 }

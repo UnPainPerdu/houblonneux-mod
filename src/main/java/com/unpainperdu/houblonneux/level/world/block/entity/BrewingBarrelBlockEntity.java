@@ -6,7 +6,7 @@ import com.unpainperdu.houblonneux.level.world.item.crafting.brewing_barrel.brew
 import com.unpainperdu.houblonneux.level.world.item.crafting.brewing_barrel.brewing.BrewingRecipe;
 import com.unpainperdu.houblonneux.level.world.item.crafting.brewing_barrel.pumping.PumpingInput;
 import com.unpainperdu.houblonneux.level.world.item.crafting.brewing_barrel.pumping.PumpingRecipe;
-import com.unpainperdu.houblonneux.neoevent.common.InventoryChangeHelper;
+import com.unpainperdu.houblonneux.neoevent.server.common.InventoryChangeHelper;
 import com.unpainperdu.houblonneux.register.ModDataComponentRegister;
 import com.unpainperdu.houblonneux.register.block.ModBlockEntityRegister;
 import com.unpainperdu.houblonneux.register.recipe.ModRecipeTypeRegister;

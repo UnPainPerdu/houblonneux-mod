@@ -1,6 +1,7 @@
 package com.unpainperdu.houblonneux.datagen.asset.model;
 
 import com.unpainperdu.houblonneux.Houblonneux;
+import com.unpainperdu.houblonneux.client.renderer.item.beer_canon.BeerCanonRenderer;
 import com.unpainperdu.houblonneux.register.ModDataComponentRegister;
 import com.unpainperdu.houblonneux.register.item.ModItemRegister;
 import com.unpainperdu.houblonneux.util.StringHelper;
@@ -70,6 +71,11 @@ public class ItemModelProvider
         this.generateDispenserHackModel(ModItemRegister.LA_BLANCHE_DE_CHEZ_NOUS_BOTTLE, this.getCustomModel(ModItemRegister.LA_BLANCHE_DE_CHEZ_NOUS_BOTTLE, "la_blanche_de_chez_nous_bottle"));
         this.generateItemWithCustomModel(ModItemRegister.LA_BLANCHE_DE_CHEZ_NOUS_GLASS.get(), "la_blanche_de_chez_nous_glass");
         this.generateItemWithCustomModel(ModItemRegister.LA_BLANCHE_DE_CHEZ_NOUS_MUG.get(), "la_blanche_de_chez_nous_mug");
+        //tools
+        //  beer_canon
+        this.generateBeerCanonModel();
+        //      part
+        //      upgrade
     }
 
     private void generateItemWithCustomModel(Item item, String modelLocation)
@@ -110,13 +116,37 @@ public class ItemModelProvider
         return ItemModelUtils.plainModel(modelAndTexture);
     }
 
+    private ItemModel.Unbaked getCustomModel(ItemLike item, Identifier modelLocation)
+    {
+        return this.getCustomModel(item.asItem(), modelLocation, Map.of());
+    }
+
+    private ItemModel.Unbaked getCustomModel(Item item, Identifier modelLocation, Map<TextureSlot, String> textureSlotAndTextureLoc)
+    {
+        ModelTemplate model = new ModelTemplate(
+                Optional.of(modelLocation),
+                Optional.of("_generated"),
+                textureSlotAndTextureLoc.keySet().toArray(new TextureSlot[0])
+        );
+
+        TextureMapping textureMapping = new TextureMapping();
+        textureSlotAndTextureLoc.forEach((slot, textureLoc) -> textureMapping.put(slot, new Material(ModelLocationUtils.decorateItemModelLocation("houblonneux:" + textureLoc))));
+
+        Identifier modelAndTexture = model.create(
+                item,
+                textureMapping,
+                this.itemModelsGenerator.modelOutput);
+
+        return ItemModelUtils.plainModel(modelAndTexture);
+    }
+
     private void generateDispenserHackModel(ItemLike item, ItemModel.Unbaked baseModel)
     {
         this.itemModelsGenerator.itemModelOutput.accept(
                 item.asItem(),
                 new ConditionalItemModel.Unbaked(
                         Optional.empty(),
-                        new HasComponent(ModDataComponentRegister.IS_DISPENSER_STANDALONE_MODEL_HACK.get(), true),
+                        new HasComponent(ModDataComponentRegister.IS_ITEM_STANDALONE_MODEL_HACK.get(), true),
                         // hack model
                         new CuboidItemModelWrapper.Unbaked(
                                 // Points to 'assets/houblonneux/models/item/hack/dispenser/... .json'
@@ -137,5 +167,19 @@ public class ItemModelProvider
     public static String getDispenserHackName(ItemLike item)
     {
         return StringHelper.getSimpleName(item.asItem()) + "_beer_dispenser";
+    }
+
+    private void generateBeerCanonModel()
+    {
+        Item beerCanon = ModItemRegister.BEER_CANON.get();
+        Identifier baseId = Identifier.fromNamespaceAndPath(Houblonneux.MOD_ID, "item/part/beer_canon/base_grip");
+
+        this.itemModelsGenerator.itemModelOutput.accept(
+                beerCanon,
+                ItemModelUtils.specialModel(
+                        baseId,
+                        new BeerCanonRenderer.Unbaked()
+                )
+        );
     }
 }

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "a": "houblonneux:base_pressurizer",
+    "x": "minecraft:copper_block",
+    "y": "#c:ingots/gold",
+    "z": "#c:gems/diamond"
+  },
+  "pattern": [
+    "yy",
+    "za",
+    "xx"
+  ],
+  "result": {
+    "id": "houblonneux:shaker_upgrade"
+  }
+}

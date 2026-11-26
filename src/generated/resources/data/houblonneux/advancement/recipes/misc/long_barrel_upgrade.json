@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_canon_part": {
+      "conditions": {
+        "items": [
+          {
+            "items": "houblonneux:base_barrel"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "houblonneux:long_barrel_upgrade"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_canon_part"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "houblonneux:long_barrel_upgrade"
+    ]
+  }
+}

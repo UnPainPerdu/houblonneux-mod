@@ -2,8 +2,9 @@ package com.unpainperdu.houblonneux.client;
 
 import com.unpainperdu.houblonneux.Houblonneux;
 import com.unpainperdu.houblonneux.client.particle.WormHoleParticle;
-import com.unpainperdu.houblonneux.client.render.BeerDispenserBlockEntityRenderer;
-import com.unpainperdu.houblonneux.client.render.CoasterBlockEntityRenderer;
+import com.unpainperdu.houblonneux.client.renderer.block.entity.BeerDispenserBlockEntityRenderer;
+import com.unpainperdu.houblonneux.client.renderer.block.entity.CoasterBlockEntityRenderer;
+import com.unpainperdu.houblonneux.client.screen.BeerCanonScreen;
 import com.unpainperdu.houblonneux.client.screen.BeerDispenserScreen;
 import com.unpainperdu.houblonneux.client.screen.BrewingBarrelScreen;
 import com.unpainperdu.houblonneux.register.ModMenuTypeRegister;
@@ -24,6 +25,7 @@ public class ClientRegister
     {
         event.register(ModMenuTypeRegister.BEER_DISPENSER.get(), BeerDispenserScreen::new);
         event.register(ModMenuTypeRegister.BREWING_BARREL.get(), BrewingBarrelScreen::new);
+        event.register(ModMenuTypeRegister.BEER_CANON.get(), BeerCanonScreen::new);
     }
 
     @SubscribeEvent

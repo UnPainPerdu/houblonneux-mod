@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "x": "#c:ingots/copper",
+    "y": "#c:ingots/gold"
+  },
+  "pattern": [
+    "yyy",
+    "xxx"
+  ],
+  "result": {
+    "id": "houblonneux:base_injector"
+  }
+}

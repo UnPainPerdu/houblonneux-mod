@@ -63,7 +63,16 @@ public class CreativeTabDisplayGenerator
             ModBlockRegister.PALE_OAK_BREWING_BARREL,
             ModBlockRegister.BAMBOO_BREWING_BARREL,
             ModBlockRegister.CRIMSON_BREWING_BARREL,
-            ModBlockRegister.WARPED_BREWING_BARREL
+            ModBlockRegister.WARPED_BREWING_BARREL,
+            //tools
+            ModItemRegister.BEER_CANON,
+            ModItemRegister.BASE_BARREL,
+            ModItemRegister.BASE_INJECTOR,
+            ModItemRegister.BASE_GRIP,
+            ModItemRegister.BASE_PRESSURIZER,
+            ModItemRegister.LONG_BARREL_UPGRADE,
+            ModItemRegister.CAPACITOR_UPGRADE,
+            ModItemRegister.SHAKER_UPGRADE
             //other
     );
 

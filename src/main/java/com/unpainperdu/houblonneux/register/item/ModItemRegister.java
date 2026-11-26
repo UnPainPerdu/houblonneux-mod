@@ -1,6 +1,7 @@
 package com.unpainperdu.houblonneux.register.item;
 
 import com.unpainperdu.houblonneux.Houblonneux;
+import com.unpainperdu.houblonneux.level.world.item.BeerCanonItem;
 import com.unpainperdu.houblonneux.level.world.item.LockerItem;
 import com.unpainperdu.houblonneux.register.block.ModBlockRegister;
 import com.unpainperdu.houblonneux.register.item.list.ItemList;
@@ -40,7 +41,7 @@ public class ModItemRegister
     public static final DeferredItem<Item> PAIN_DIEUX_MUG = registerBeerItem("pain_dieux_mug", ModItemProperties.PAIN_DIEUX_MUG_PROPERTIES);
     //  real_dwarve
     public static final DeferredItem<Item> REAL_DWARVE_BOTTLE = registerBeerItem("real_dwarve_bottle", ModItemProperties.REAL_DWARVE_BOTTLE_PROPERTIES);
-    public static final DeferredItem<Item>REAL_DWARVE_GLASS = registerBeerItem("real_dwarve_glass", ModItemProperties.REAL_DWARVE_GLASS_PROPERTIES);
+    public static final DeferredItem<Item> REAL_DWARVE_GLASS = registerBeerItem("real_dwarve_glass", ModItemProperties.REAL_DWARVE_GLASS_PROPERTIES);
     public static final DeferredItem<Item> REAL_DWARVE_MUG = registerBeerItem("real_dwarve_mug", ModItemProperties.REAL_DWARVE_MUG_PROPERTIES);
     //  pied_de_geants
     public static final DeferredItem<Item> PIED_DE_GEANTS_BOTTLE = registerBeerItem("pied_de_geants_bottle", ModItemProperties.PIED_DE_GEANTS_BOTTLE_PROPERTIES);
@@ -50,6 +51,18 @@ public class ModItemRegister
     public static final DeferredItem<Item> LA_BLANCHE_DE_CHEZ_NOUS_BOTTLE = registerBeerItem("la_blanche_de_chez_nous_bottle", ModItemProperties.LA_BLANCHE_DE_CHEZ_NOUS_BOTTLE_PROPERTIES);
     public static final DeferredItem<Item> LA_BLANCHE_DE_CHEZ_NOUS_GLASS = registerBeerItem("la_blanche_de_chez_nous_glass", ModItemProperties.LA_BLANCHE_DE_CHEZ_NOUS_GLASS_PROPERTIES);
     public static final DeferredItem<Item> LA_BLANCHE_DE_CHEZ_NOUS_MUG = registerBeerItem("la_blanche_de_chez_nous_mug", ModItemProperties.LA_BLANCHE_DE_CHEZ_NOUS_MUG_PROPERTIES);
+    //tools
+    //  beer_canon
+    public static final DeferredItem<BeerCanonItem> BEER_CANON = ITEMS.registerItem("beer_canon", BeerCanonItem::new, () -> ModItemProperties.BEER_CANON_PROPERTIES);
+    //      part
+    public static final DeferredItem<Item> BASE_BARREL = ITEMS.registerItem("base_barrel", Item::new);
+    public static final DeferredItem<Item> BASE_INJECTOR = ITEMS.registerItem("base_injector", Item::new);
+    public static final DeferredItem<Item> BASE_GRIP = ITEMS.registerItem("base_grip", Item::new);
+    public static final DeferredItem<Item> BASE_PRESSURIZER = ITEMS.registerItem("base_pressurizer", Item::new);
+    //      upgrade
+    public static final DeferredItem<Item> LONG_BARREL_UPGRADE = ITEMS.registerItem("long_barrel_upgrade", Item::new);
+    public static final DeferredItem<Item> SHAKER_UPGRADE = ITEMS.registerItem("shaker_upgrade", Item::new);
+    public static final DeferredItem<Item> CAPACITOR_UPGRADE = ITEMS.registerItem("capacitor_upgrade", Item::new);
 
     public static void register(IEventBus event)
     {
