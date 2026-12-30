@@ -2,14 +2,15 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "x": "minecraft:copper_block",
+    "x": "#c:ingots/copper",
     "y": "#c:ingots/gold"
   },
   "pattern": [
-    " yx",
-    "yxx"
+    "yyy",
+    "xxx",
+    "yyy"
   ],
   "result": {
-    "id": "houblonneux:base_pressurizer"
+    "id": "houblonneux:default_injector"
   }
 }

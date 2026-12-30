@@ -133,5 +133,15 @@ public class FrenchLanguageProvider extends LanguageProvider
         this.add(ModBlockRegister.BAMBOO_BREWING_BARREL.asItem(), "Tonneau de fermentation en bambou");
         this.add(ModBlockRegister.CRIMSON_BREWING_BARREL.asItem(), "Tonneau de fermentation carmin");
         this.add(ModBlockRegister.WARPED_BREWING_BARREL.asItem(), "Tonneau de fermentation birscornue");
+        //  beer_canon
+        //      part
+        this.add(ModItemRegister.DEFAULT_BARREL.asItem(), "Canon du canon à bière");
+        this.add(ModItemRegister.DEFAULT_GRIP.asItem(), "Poignée du canon à bière");
+        this.add(ModItemRegister.DEFAULT_INJECTOR.asItem(), "Injecteur du canon à bière");
+        this.add(ModItemRegister.DEFAULT_PRESSURIZER.asItem(), "Pressuriseur du canon à bière");
+        //      upgrade
+        this.add(ModItemRegister.LONG_BARREL.asItem(), "Canon long du canon à bière");
+        this.add(ModItemRegister.EXTENDED_INJECTOR.asItem(), "Injecteur grande capacité du canon à bière");
+        this.add(ModItemRegister.PRESSURIZER_WITH_SHAKER.asItem(), "Pressuriseur-mélangeur du canon à bière");
     }
 }

@@ -3,14 +3,15 @@
   "category": "misc",
   "key": {
     "x": "minecraft:copper_block",
-    "y": "houblonneux:base_injector"
+    "y": "#c:ingots/copper",
+    "z": "#minecraft:planks"
   },
   "pattern": [
-    " x ",
-    "xyx",
-    " x "
+    "yyy",
+    "xzx",
+    "yyy"
   ],
   "result": {
-    "id": "houblonneux:capacitor_upgrade"
+    "id": "houblonneux:default_pressurizer"
   }
 }

@@ -1,6 +1,8 @@
 package com.unpainperdu.houblonneux.register.item;
 
+import com.unpainperdu.houblonneux.level.world.component.BeerCanonModifier;
 import com.unpainperdu.houblonneux.level.world.item.consume_effect.beer.*;
+import com.unpainperdu.houblonneux.register.ModDataComponentRegister;
 import com.unpainperdu.houblonneux.register.ModSoundRegister;
 import com.unpainperdu.houblonneux.register.extensible_enum.ModItemUseAnimation;
 import net.minecraft.core.component.DataComponents;
@@ -13,6 +15,7 @@ import net.minecraft.world.item.component.ItemLore;
 import net.minecraft.world.item.component.UseRemainder;
 
 import java.util.List;
+import java.util.function.Supplier;
 
 public class ModItemProperties
 {
@@ -159,6 +162,43 @@ public class ModItemProperties
             .component(DataComponents.CONSUMABLE, getGenericBeerConsumable(new LaBlancheDeChezNousConsumeEffect(BeerType.MUG)))
             .component(DataComponents.LORE, new ItemLore(List.of(LaBlancheDeChezNousConsumeEffect.MUG_TOOLTIP)))
             .stacksTo(4);
+
+    public static final Supplier<Item.Properties> DEFAULT_BARREL_PROPERTIES = () -> new Item.Properties()
+            .component(ModDataComponentRegister.BEER_CANON_MODIFIER, BeerCanonModifier.builder().part(BeerCanonModifier.Part.BARREL).build())
+            .stacksTo(1);
+
+    public static final Supplier<Item.Properties> DEFAULT_INJECTOR_PROPERTIES = () -> new Item.Properties()
+            .component(ModDataComponentRegister.BEER_CANON_MODIFIER, BeerCanonModifier.builder().part(BeerCanonModifier.Part.INJECTOR).build())
+            .stacksTo(1);
+
+    public static final Supplier<Item.Properties> DEFAULT_GRIP_PROPERTIES = () -> new Item.Properties()
+            .component(ModDataComponentRegister.BEER_CANON_MODIFIER, BeerCanonModifier.builder().part(BeerCanonModifier.Part.GRIP).build())
+            .stacksTo(1);
+
+    public static final Supplier<Item.Properties> DEFAULT_PRESSURIZER_PROPERTIES = () -> new Item.Properties()
+            .component(ModDataComponentRegister.BEER_CANON_MODIFIER, BeerCanonModifier.builder().part(BeerCanonModifier.Part.PRESSURIZER).build())
+            .stacksTo(1);
+
+    public static final Supplier<Item.Properties> LONG_BARREL_PROPERTIES = () -> new Item.Properties()
+            .component(ModDataComponentRegister.BEER_CANON_MODIFIER, BeerCanonModifier.builder().part(BeerCanonModifier.Part.BARREL)
+                    .setProjectileSpeedFactor(2F)
+                    .build())
+            .stacksTo(1);
+
+    public static final Supplier<Item.Properties> PRESSURIZER_WITH_SHAKER_PROPERTIES = () -> new Item.Properties()
+            .component(ModDataComponentRegister.BEER_CANON_MODIFIER, BeerCanonModifier.builder().part(BeerCanonModifier.Part.PRESSURIZER)
+                    .setProjectileSpeedFactor(0.9F)
+                    .setGravityFactor(1.1F)
+                    .canShake()
+                    .build())
+            .stacksTo(1);
+
+    public static final Supplier<Item.Properties> EXTENDED_INJECTOR_PROPERTIES = () -> new Item.Properties()
+            .component(ModDataComponentRegister.BEER_CANON_MODIFIER, BeerCanonModifier.builder().part(BeerCanonModifier.Part.INJECTOR)
+                    .setCapacityFactor(3F)
+                    .setProjectileSpeedFactor(0.7F)
+                    .build())
+            .stacksTo(1);
 
     private static Consumable getGenericBeerConsumable(AbstractBeerConsumeEffect consumeEffect)
     {

@@ -55,14 +55,14 @@ public class ModItemRegister
     //  beer_canon
     public static final DeferredItem<BeerCanonItem> BEER_CANON = ITEMS.registerItem("beer_canon", BeerCanonItem::new, () -> ModItemProperties.BEER_CANON_PROPERTIES);
     //      part
-    public static final DeferredItem<Item> BASE_BARREL = ITEMS.registerItem("base_barrel", Item::new);
-    public static final DeferredItem<Item> BASE_INJECTOR = ITEMS.registerItem("base_injector", Item::new);
-    public static final DeferredItem<Item> BASE_GRIP = ITEMS.registerItem("base_grip", Item::new);
-    public static final DeferredItem<Item> BASE_PRESSURIZER = ITEMS.registerItem("base_pressurizer", Item::new);
+    public static final DeferredItem<Item> DEFAULT_BARREL = ITEMS.registerItem("default_barrel", Item::new, ModItemProperties.DEFAULT_BARREL_PROPERTIES);
+    public static final DeferredItem<Item> DEFAULT_INJECTOR = ITEMS.registerItem("default_injector", Item::new, ModItemProperties.DEFAULT_INJECTOR_PROPERTIES);
+    public static final DeferredItem<Item> DEFAULT_GRIP = ITEMS.registerItem("default_grip", Item::new, ModItemProperties.DEFAULT_GRIP_PROPERTIES);
+    public static final DeferredItem<Item> DEFAULT_PRESSURIZER = ITEMS.registerItem("default_pressurizer", Item::new, ModItemProperties.DEFAULT_PRESSURIZER_PROPERTIES);
     //      upgrade
-    public static final DeferredItem<Item> LONG_BARREL_UPGRADE = ITEMS.registerItem("long_barrel_upgrade", Item::new);
-    public static final DeferredItem<Item> SHAKER_UPGRADE = ITEMS.registerItem("shaker_upgrade", Item::new);
-    public static final DeferredItem<Item> CAPACITOR_UPGRADE = ITEMS.registerItem("capacitor_upgrade", Item::new);
+    public static final DeferredItem<Item> LONG_BARREL = ITEMS.registerItem("long_barrel", Item::new, ModItemProperties.LONG_BARREL_PROPERTIES);
+    public static final DeferredItem<Item> PRESSURIZER_WITH_SHAKER = ITEMS.registerItem("pressurizer_with_shaker", Item::new, ModItemProperties.PRESSURIZER_WITH_SHAKER_PROPERTIES);
+    public static final DeferredItem<Item> EXTENDED_INJECTOR = ITEMS.registerItem("extended_injector", Item::new, ModItemProperties.EXTENDED_INJECTOR_PROPERTIES);
 
     public static void register(IEventBus event)
     {

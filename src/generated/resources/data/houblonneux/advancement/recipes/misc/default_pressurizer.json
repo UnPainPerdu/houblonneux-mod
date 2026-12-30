@@ -1,11 +1,11 @@
 {
   "parent": "minecraft:recipes/root",
   "criteria": {
-    "has_injector_part": {
+    "has_copper_ingot": {
       "conditions": {
         "items": [
           {
-            "items": "houblonneux:base_injector"
+            "items": "#c:ingots/copper"
           }
         ]
       },
@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "houblonneux:capacitor_upgrade"
+        "recipe": "houblonneux:default_pressurizer"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
@@ -21,12 +21,12 @@
   "requirements": [
     [
       "has_the_recipe",
-      "has_injector_part"
+      "has_copper_ingot"
     ]
   ],
   "rewards": {
     "recipes": [
-      "houblonneux:capacitor_upgrade"
+      "houblonneux:default_pressurizer"
     ]
   }
 }

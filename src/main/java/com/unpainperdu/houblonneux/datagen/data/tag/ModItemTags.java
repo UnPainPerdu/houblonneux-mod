@@ -14,8 +14,6 @@ public class ModItemTags
     public static final TagKey<Item> BEER_GLASS = create("beer_glass");
     public static final TagKey<Item> BEER_MUG = create("beer_mug");
     public static final TagKey<Item> BEER = create("beer");
-    public static final TagKey<Item> BEER_CANON_PART = create("beer_canon_part");
-    public static final TagKey<Item> BEER_CANON_UPGRADE = create("beer_canon_upgrade");
 
     public static TagKey<Item> create(String name)
     {

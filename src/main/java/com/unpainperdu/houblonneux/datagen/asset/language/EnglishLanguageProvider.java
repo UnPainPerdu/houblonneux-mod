@@ -157,5 +157,15 @@ public class EnglishLanguageProvider extends LanguageProvider
         this.add(ModBlockRegister.BAMBOO_BREWING_BARREL.asItem(), "Bamboo Brewing Barrel");
         this.add(ModBlockRegister.CRIMSON_BREWING_BARREL.asItem(), "Crimson Brewing Barrel");
         this.add(ModBlockRegister.WARPED_BREWING_BARREL.asItem(), "Warped Brewing Barrel");
+        //  beer_canon
+        //      part
+        this.add(ModItemRegister.DEFAULT_BARREL.asItem(), "Beer Canon Barrel");
+        this.add(ModItemRegister.DEFAULT_GRIP.asItem(), "Beer Canon Grip");
+        this.add(ModItemRegister.DEFAULT_INJECTOR.asItem(), "Beer Canon Injector");
+        this.add(ModItemRegister.DEFAULT_PRESSURIZER.asItem(), "Beer Canon Pressurizer");
+        //      upgrade
+        this.add(ModItemRegister.LONG_BARREL.asItem(), "Beer Canon Long Barrel");
+        this.add(ModItemRegister.EXTENDED_INJECTOR.asItem(), "Beer Canon Extended Injector");
+        this.add(ModItemRegister.PRESSURIZER_WITH_SHAKER.asItem(), "Beer Canon Pressurizer With Shaker");
     }
 }

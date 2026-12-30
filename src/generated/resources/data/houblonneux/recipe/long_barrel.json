@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "x": "houblonneux:default_barrel",
+    "y": "#c:ingots/copper"
+  },
+  "pattern": [
+    " y ",
+    "xyx",
+    " y "
+  ],
+  "result": {
+    "id": "houblonneux:long_barrel"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "x": "#c:ingots/gold",
+    "y": "minecraft:gold_block",
+    "z": "houblonneux:default_injector"
+  },
+  "pattern": [
+    " x ",
+    "yzy",
+    " x "
+  ],
+  "result": {
+    "id": "houblonneux:extended_injector"
+  }
+}

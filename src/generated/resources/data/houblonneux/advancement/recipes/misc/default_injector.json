@@ -1,11 +1,21 @@
 {
   "parent": "minecraft:recipes/root",
   "criteria": {
-    "has_pressurizer_part": {
+    "has_copper_ingot": {
       "conditions": {
         "items": [
           {
-            "items": "houblonneux:base_pressurizer"
+            "items": "#c:ingots/copper"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_gold_ingot": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/gold"
           }
         ]
       },
@@ -13,7 +23,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "houblonneux:shaker_upgrade"
+        "recipe": "houblonneux:default_injector"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
@@ -21,12 +31,13 @@
   "requirements": [
     [
       "has_the_recipe",
-      "has_pressurizer_part"
+      "has_copper_ingot",
+      "has_gold_ingot"
     ]
   ],
   "rewards": {
     "recipes": [
-      "houblonneux:shaker_upgrade"
+      "houblonneux:default_injector"
     ]
   }
 }

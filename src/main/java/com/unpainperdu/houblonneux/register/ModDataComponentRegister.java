@@ -3,6 +3,7 @@ package com.unpainperdu.houblonneux.register;
 import com.mojang.serialization.Codec;
 import com.unpainperdu.houblonneux.Houblonneux;
 import com.unpainperdu.houblonneux.level.world.component.BeerCanonContents;
+import com.unpainperdu.houblonneux.level.world.component.BeerCanonModifier;
 import com.unpainperdu.houblonneux.level.world.component.ImmediateRollTable;
 import com.unpainperdu.houblonneux.level.world.component.WrappedDispenserTradeTableKey;
 import com.unpainperdu.houblonneux.level.world.item.crafting.brewing_barrel.brewing.BrewingRecipe;
@@ -60,10 +61,10 @@ public class ModDataComponentRegister
                     .networkSynchronized(BeerCanonContents.STREAM_CODEC)
     );
 
-    public static final DeferredHolder<DataComponentType<?>, DataComponentType<Boolean>> IS_BEER_CANON_PART_MODEL_HACK = register(
-            "is_beer_canon_part_model_hack",
-            b -> b.persistent(Codec.BOOL)
-                    .networkSynchronized(ByteBufCodecs.BOOL)
+    public static final DeferredHolder<DataComponentType<?>, DataComponentType<BeerCanonModifier>> BEER_CANON_MODIFIER = register(
+            "beer_canon_modifier",
+            b -> b.persistent(BeerCanonModifier.CODEC)
+                    .networkSynchronized(BeerCanonModifier.STREAM_CODEC)
     );
 
     private static <T> DeferredHolder<DataComponentType<?>, DataComponentType<T>> register(String id, UnaryOperator<DataComponentType.Builder<T>> builder)

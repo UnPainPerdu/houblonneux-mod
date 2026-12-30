@@ -2,13 +2,15 @@
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "key": {
-    "x": "houblonneux:base_barrel",
-    "y": "houblonneux:base_injector",
-    "z": "houblonneux:base_pressurizer"
+    "w": "houblonneux:default_grip",
+    "x": "houblonneux:default_barrel",
+    "y": "houblonneux:default_injector",
+    "z": "houblonneux:default_pressurizer"
   },
   "pattern": [
     " y",
-    "xz"
+    "xz",
+    " w"
   ],
   "result": {
     "id": "houblonneux:beer_canon"

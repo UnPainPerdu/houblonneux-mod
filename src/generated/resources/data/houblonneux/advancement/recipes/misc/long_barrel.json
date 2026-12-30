@@ -1,11 +1,11 @@
 {
   "parent": "minecraft:recipes/root",
   "criteria": {
-    "has_copper_ingot": {
+    "has_canon_part": {
       "conditions": {
         "items": [
           {
-            "items": "#c:ingots/copper"
+            "items": "houblonneux:default_barrel"
           }
         ]
       },
@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "houblonneux:base_injector"
+        "recipe": "houblonneux:long_barrel"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
@@ -21,12 +21,12 @@
   "requirements": [
     [
       "has_the_recipe",
-      "has_copper_ingot"
+      "has_canon_part"
     ]
   ],
   "rewards": {
     "recipes": [
-      "houblonneux:base_injector"
+      "houblonneux:long_barrel"
     ]
   }
 }

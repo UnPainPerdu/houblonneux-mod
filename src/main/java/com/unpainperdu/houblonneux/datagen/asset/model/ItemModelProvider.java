@@ -75,7 +75,14 @@ public class ItemModelProvider
         //  beer_canon
         this.generateBeerCanonModel();
         //      part
+        this.generateItemWithCustomModel(ModItemRegister.DEFAULT_BARREL.get(), "default_barrel");
+        this.generateItemWithCustomModel(ModItemRegister.DEFAULT_GRIP.get(), "default_grip");
+        this.generateItemWithCustomModel(ModItemRegister.DEFAULT_INJECTOR.get(), "default_injector");
+        this.generateItemWithCustomModel(ModItemRegister.DEFAULT_PRESSURIZER.get(), "default_pressurizer");
         //      upgrade
+        this.generateItemWithCustomModel(ModItemRegister.LONG_BARREL.get(), "long_barrel");
+        this.generateItemWithCustomModel(ModItemRegister.EXTENDED_INJECTOR.get(), "extended_injector");
+        this.generateItemWithCustomModel(ModItemRegister.PRESSURIZER_WITH_SHAKER.get(), "pressurizer_with_shaker");
     }
 
     private void generateItemWithCustomModel(Item item, String modelLocation)

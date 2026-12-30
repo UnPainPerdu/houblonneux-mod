@@ -3,13 +3,12 @@
   "category": "misc",
   "key": {
     "x": "#c:ingots/copper",
-    "y": "#c:ingots/gold"
+    "y": "minecraft:copper_block"
   },
   "pattern": [
-    "yyy",
-    "xxx"
+    "xyx"
   ],
   "result": {
-    "id": "houblonneux:base_injector"
+    "id": "houblonneux:default_barrel"
   }
 }

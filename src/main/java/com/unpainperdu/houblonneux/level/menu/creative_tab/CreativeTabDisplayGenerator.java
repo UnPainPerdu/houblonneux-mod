@@ -66,13 +66,13 @@ public class CreativeTabDisplayGenerator
             ModBlockRegister.WARPED_BREWING_BARREL,
             //tools
             ModItemRegister.BEER_CANON,
-            ModItemRegister.BASE_BARREL,
-            ModItemRegister.BASE_INJECTOR,
-            ModItemRegister.BASE_GRIP,
-            ModItemRegister.BASE_PRESSURIZER,
-            ModItemRegister.LONG_BARREL_UPGRADE,
-            ModItemRegister.CAPACITOR_UPGRADE,
-            ModItemRegister.SHAKER_UPGRADE
+            ModItemRegister.DEFAULT_BARREL,
+            ModItemRegister.DEFAULT_INJECTOR,
+            ModItemRegister.DEFAULT_GRIP,
+            ModItemRegister.DEFAULT_PRESSURIZER,
+            ModItemRegister.LONG_BARREL,
+            ModItemRegister.EXTENDED_INJECTOR,
+            ModItemRegister.PRESSURIZER_WITH_SHAKER
             //other
     );
 

@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "houblonneux:base_pressurizer"
+        "recipe": "houblonneux:default_barrel"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
@@ -26,7 +26,7 @@
   ],
   "rewards": {
     "recipes": [
-      "houblonneux:base_pressurizer"
+      "houblonneux:default_barrel"
     ]
   }
 }
