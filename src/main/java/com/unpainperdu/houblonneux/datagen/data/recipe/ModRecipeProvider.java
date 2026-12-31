@@ -165,6 +165,13 @@ public class ModRecipeProvider extends RecipeProvider
                 .pattern("yyy")
                 .unlockedBy("has_copper_ingot", this.has(Tags.Items.INGOTS_COPPER))
                 .save(this.output);
+        this.shaped(RecipeCategory.MISC, ModItemRegister.DEFAULT_GRIP, 1)
+                .define('x', Tags.Items.INGOTS_COPPER)
+                .define('y', ItemTags.LOGS)
+                .pattern("xxx")
+                .pattern("y y")
+                .unlockedBy("has_copper_ingot", this.has(Tags.Items.INGOTS_COPPER))
+                .save(this.output);
         //      upgrade
         this.shaped(RecipeCategory.MISC, ModItemRegister.LONG_BARREL, 1)
                 .define('x', ModItemRegister.DEFAULT_BARREL)
@@ -175,7 +182,7 @@ public class ModRecipeProvider extends RecipeProvider
                 .unlockedBy("has_canon_part", this.has(ModItemRegister.DEFAULT_BARREL))
                 .save(this.output);
         this.shaped(RecipeCategory.MISC, ModItemRegister.EXTENDED_INJECTOR, 1)
-                .define('x',Tags.Items.INGOTS_GOLD)
+                .define('x', Tags.Items.INGOTS_GOLD)
                 .define('y', Items.GOLD_BLOCK)
                 .define('z', ModItemRegister.DEFAULT_INJECTOR)
                 .pattern(" x ")

@@ -158,6 +158,7 @@ public class EnglishLanguageProvider extends LanguageProvider
         this.add(ModBlockRegister.CRIMSON_BREWING_BARREL.asItem(), "Crimson Brewing Barrel");
         this.add(ModBlockRegister.WARPED_BREWING_BARREL.asItem(), "Warped Brewing Barrel");
         //  beer_canon
+        this.add(ModItemRegister.BEER_CANON.asItem(), "Beer Canon");
         //      part
         this.add(ModItemRegister.DEFAULT_BARREL.asItem(), "Beer Canon Barrel");
         this.add(ModItemRegister.DEFAULT_GRIP.asItem(), "Beer Canon Grip");

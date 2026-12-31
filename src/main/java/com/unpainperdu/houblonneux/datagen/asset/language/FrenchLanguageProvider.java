@@ -134,6 +134,7 @@ public class FrenchLanguageProvider extends LanguageProvider
         this.add(ModBlockRegister.CRIMSON_BREWING_BARREL.asItem(), "Tonneau de fermentation carmin");
         this.add(ModBlockRegister.WARPED_BREWING_BARREL.asItem(), "Tonneau de fermentation birscornue");
         //  beer_canon
+        this.add(ModItemRegister.BEER_CANON.asItem(), "Canon à bière");
         //      part
         this.add(ModItemRegister.DEFAULT_BARREL.asItem(), "Canon du canon à bière");
         this.add(ModItemRegister.DEFAULT_GRIP.asItem(), "Poignée du canon à bière");

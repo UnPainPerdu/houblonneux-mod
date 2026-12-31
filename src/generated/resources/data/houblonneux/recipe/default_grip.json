@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "x": "#c:ingots/copper",
+    "y": "#minecraft:logs"
+  },
+  "pattern": [
+    "xxx",
+    "y y"
+  ],
+  "result": {
+    "id": "houblonneux:default_grip"
+  }
+}
