@@ -96,7 +96,7 @@ public record BeerCanonRenderer() implements SpecialModelRenderer<BeerCanonConte
         {
             part.put(BeerCanonModifier.Part.INJECTOR, injector);
         }
-        if (pressurizer.isEmpty())
+        if (!pressurizer.isEmpty())
         {
             part.put(BeerCanonModifier.Part.PRESSURIZER, pressurizer);
         }
