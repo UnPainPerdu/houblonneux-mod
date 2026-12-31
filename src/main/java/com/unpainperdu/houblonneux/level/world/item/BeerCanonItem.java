@@ -20,9 +20,9 @@ public class BeerCanonItem extends Item
 {
     public static final int SLOT_NUMBER = 6;
     public static final int[] BOTTLE_SLOT = {0, 1, 2};
-    public static final int CAPACITOR_UPGRADE_SLOT = 3;
-    public static final int LONG_BARREL_UPGRADE_SLOT = 4;
-    public static final int SHAKER_UPGRADE_SLOT = 5;
+    public static final int INJECTOR_UPGRADE_SLOT = 3;
+    public static final int BARREL_UPGRADE_SLOT = 4;
+    public static final int PRESSURIZER_UPGRADE_SLOT = 5;
 
     public static final String MENU_KEY = "menu.title.houblonneux.beer_canon_menu";
 

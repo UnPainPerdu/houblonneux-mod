@@ -1,7 +1,7 @@
 {
   "model": {
     "type": "minecraft:special",
-    "base": "houblonneux:item/part/beer_canon/base_grip",
+    "base": "houblonneux:item/beer_canon_helper",
     "model": {
       "type": "houblonneux:beer_canon_model"
     }

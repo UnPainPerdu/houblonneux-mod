@@ -35,28 +35,28 @@ public class ModStandaloneModelRegister
         event.register(
                 BASE_GRIP_MODEL,
                 SimpleUnbakedStandaloneModel.simpleModelWrapper(
-                        Identifier.fromNamespaceAndPath(Houblonneux.MOD_ID, "item/part/beer_canon/base_grip")
+                        Identifier.fromNamespaceAndPath(Houblonneux.MOD_ID, "item/default_grip")
                 )
         );
 
         event.register(
                 BASE_BARREL_MODEL,
                 SimpleUnbakedStandaloneModel.simpleModelWrapper(
-                        Identifier.fromNamespaceAndPath(Houblonneux.MOD_ID, "item/part/beer_canon/base_barrel")
+                        Identifier.fromNamespaceAndPath(Houblonneux.MOD_ID, "item/default_barrel")
                 )
         );
 
         event.register(
                 BASE_INJECTOR_MODEL,
                 SimpleUnbakedStandaloneModel.simpleModelWrapper(
-                        Identifier.fromNamespaceAndPath(Houblonneux.MOD_ID, "item/part/beer_canon/base_injector")
+                        Identifier.fromNamespaceAndPath(Houblonneux.MOD_ID, "item/default_injector")
                 )
         );
 
         event.register(
                 BASE_PRESSURIZER_MODEL,
                 SimpleUnbakedStandaloneModel.simpleModelWrapper(
-                        Identifier.fromNamespaceAndPath(Houblonneux.MOD_ID, "item/part/beer_canon/base_pressurizer")
+                        Identifier.fromNamespaceAndPath(Houblonneux.MOD_ID, "item/default_pressurizer")
                 )
         );
     }

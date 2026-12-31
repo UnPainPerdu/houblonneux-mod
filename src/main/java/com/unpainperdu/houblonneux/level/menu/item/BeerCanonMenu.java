@@ -33,9 +33,9 @@ public class BeerCanonMenu extends AbstractContainerMenu
         this.addSlot(new SingleItemTagSlot(this.container, BeerCanonItem.BOTTLE_SLOT[0], 152, 73, ModItemTags.BEER_BOTTLE));
         this.addSlot(new SingleItemTagSlot(this.container, BeerCanonItem.BOTTLE_SLOT[1], 152, 55, ModItemTags.BEER_BOTTLE));
         this.addSlot(new SingleItemTagSlot(this.container, BeerCanonItem.BOTTLE_SLOT[2], 152, 37, ModItemTags.BEER_BOTTLE));
-        this.addSlot(new SingleItemSlot(this.container, BeerCanonItem.SHAKER_UPGRADE_SLOT, 18, 73, ModItemRegister.PRESSURIZER_WITH_SHAKER));
-        this.addSlot(new SingleItemSlot(this.container, BeerCanonItem.CAPACITOR_UPGRADE_SLOT, 53, 73, ModItemRegister.EXTENDED_INJECTOR));
-        this.addSlot(new SingleItemSlot(this.container, BeerCanonItem.LONG_BARREL_UPGRADE_SLOT, 107, 73, ModItemRegister.LONG_BARREL));
+        this.addSlot(new SingleItemSlot(this.container, BeerCanonItem.PRESSURIZER_UPGRADE_SLOT, 18, 73, ModItemRegister.PRESSURIZER_WITH_SHAKER));
+        this.addSlot(new SingleItemSlot(this.container, BeerCanonItem.INJECTOR_UPGRADE_SLOT, 53, 73, ModItemRegister.EXTENDED_INJECTOR));
+        this.addSlot(new SingleItemSlot(this.container, BeerCanonItem.BARREL_UPGRADE_SLOT, 107, 73, ModItemRegister.LONG_BARREL));
 
         this.addStandardInventorySlots(inventory, 8, 102);
     }

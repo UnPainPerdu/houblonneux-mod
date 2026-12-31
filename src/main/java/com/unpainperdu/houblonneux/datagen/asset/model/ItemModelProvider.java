@@ -179,7 +179,7 @@ public class ItemModelProvider
     private void generateBeerCanonModel()
     {
         Item beerCanon = ModItemRegister.BEER_CANON.get();
-        Identifier baseId = Identifier.fromNamespaceAndPath(Houblonneux.MOD_ID, "item/part/beer_canon/base_grip");
+        Identifier baseId = Identifier.fromNamespaceAndPath(Houblonneux.MOD_ID, "item/beer_canon_helper");
 
         this.itemModelsGenerator.itemModelOutput.accept(
                 beerCanon,
